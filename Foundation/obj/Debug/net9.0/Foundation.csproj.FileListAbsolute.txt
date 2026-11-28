@@ -1,0 +1,75 @@
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.exe
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.deps.json
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.runtimeconfig.json
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfoInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfo.cs
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.csproj.CoreCompileInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\refint\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.genruntimeconfig.cache
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\ref\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.sourcelink.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.exe
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.deps.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.runtimeconfig.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfoInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfo.cs
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.csproj.CoreCompileInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.sourcelink.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\refint\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.genruntimeconfig.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\ref\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.exe
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.deps.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.runtimeconfig.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfoInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfo.cs
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.csproj.CoreCompileInputs.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.sourcelink.json
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\refint\Foundation.dll
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.pdb
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.genruntimeconfig.cache
+C:\Users\mlibo\Downloads\AccessGuard_Solution\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\ref\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.exe
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.deps.json
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.runtimeconfig.json
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.pdb
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfoInputs.cache
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfo.cs
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.csproj.CoreCompileInputs.cache
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.sourcelink.json
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\refint\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.pdb
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.genruntimeconfig.cache
+C:\Users\MUTAVHATSINDI OLUGA\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\ref\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.exe
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.deps.json
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.runtimeconfig.json
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\bin\Debug\net9.0\Foundation.pdb
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfoInputs.cache
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.AssemblyInfo.cs
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.csproj.CoreCompileInputs.cache
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.sourcelink.json
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\refint\Foundation.dll
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.pdb
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\Foundation.genruntimeconfig.cache
+C:\Users\MUTAVHATSINDI OLUGA\OneDrive\Documents\AccessGuard_Solution\AccessGuard\Foundation\obj\Debug\net9.0\ref\Foundation.dll

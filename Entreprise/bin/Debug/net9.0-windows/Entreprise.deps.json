@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Entreprise/1.0.0": {
+        "dependencies": {
+          "Engine": "1.0.0",
+          "Foundation": "1.0.0"
+        },
+        "runtime": {
+          "Entreprise.dll": {}
+        }
+      },
+      "Engine/1.0.0": {
+        "dependencies": {
+          "Foundation": "1.0.0"
+        },
+        "runtime": {
+          "Engine.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Foundation/1.0.0": {
+        "runtime": {
+          "Foundation.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Entreprise/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Engine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Foundation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
